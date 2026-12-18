@@ -1,0 +1,11 @@
+# Usuários obtidos via enumeração SMB real (enum4linux -U 192.168.56.101)
+msfadmin
+root
+user
+service
+postgres
+mysql
+ftp
+sync
+backup
+games

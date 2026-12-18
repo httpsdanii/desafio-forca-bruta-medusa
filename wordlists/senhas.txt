@@ -1,0 +1,8 @@
+msfadmin
+123456
+password
+admin
+root
+toor
+letmein
+senha123
